@@ -1,0 +1,37 @@
+{
+ "duration": 23.954,
+ "voice": "am_michael",
+ "speed": 1.05,
+ "lines": [
+  {
+   "i": 0,
+   "text": "You buy a five dollar coffee every workday.",
+   "start": 0.45,
+   "end": 2.957
+  },
+  {
+   "i": 1,
+   "text": "Feels small, right?",
+   "start": 3.277,
+   "end": 4.402
+  },
+  {
+   "i": 2,
+   "text": "That's twenty-five dollars a week. About thirteen hundred dollars a year.",
+   "start": 4.722,
+   "end": 8.93
+  },
+  {
+   "i": 3,
+   "text": "Put that money in an index fund instead. At seven percent, in ten years, it could grow to about eighteen thousand dollars.",
+   "start": 9.33,
+   "end": 17.222
+  },
+  {
+   "i": 4,
+   "text": "You don't have to quit coffee. Just know what it really costs.",
+   "start": 17.672,
+   "end": 21.034
+  }
+ ]
+}

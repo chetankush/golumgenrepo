@@ -1,0 +1,32 @@
+{
+ "title": "The Real Cost Of Your Coffee",
+ "voice": "am_michael",
+ "speed": 1.05,
+ "lead": 0.45,
+ "outro": 2.6,
+ "gap": 0.32,
+ "music": "audio/music.wav",
+ "sources": [
+  "$5 x 5 workdays = $25/week; x 52 = $1,300/year.",
+  "$1,300 a year for 10 years at 7% a year: 1300*((1.07^10-1)/0.07) = $17,961 (about $18,000). 7% is a long-run stock index average, not guaranteed."
+ ],
+ "lines": [
+  {
+   "text": "You buy a five dollar coffee every workday."
+  },
+  {
+   "text": "Feels small, right?"
+  },
+  {
+   "text": "That's twenty-five dollars a week. About thirteen hundred dollars a year.",
+   "gap": 0.4
+  },
+  {
+   "text": "Put that money in an index fund instead. At seven percent, in ten years, it could grow to about eighteen thousand dollars.",
+   "gap": 0.45
+  },
+  {
+   "text": "You don't have to quit coffee. Just know what it really costs."
+  }
+ ]
+}

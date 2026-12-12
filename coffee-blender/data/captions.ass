@@ -1,0 +1,70 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Word,Inter Black,104,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,0,0,0,0,100,100,0,0,1,9,4,5,40,40,0,1
+Style: Note,Inter ExtraBold,30,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,0,0,0,0,100,100,0,0,1,4,0,2,60,60,150,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.45,0:00:00.58,Word,,0,0,0,,{\pos(540,1330)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}YOU
+Dialogue: 0,0:00:00.58,0:00:00.78,Word,,0,0,0,,{\pos(540,1330)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}BUY
+Dialogue: 0,0:00:00.78,0:00:00.88,Word,,0,0,0,,{\pos(540,1330)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}A
+Dialogue: 0,0:00:00.88,0:00:01.07,Word,,0,0,0,,{\pos(540,1330)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}FIVE
+Dialogue: 0,0:00:01.07,0:00:01.36,Word,,0,0,0,,{\pos(540,1330)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}DOLLAR
+Dialogue: 0,0:00:01.36,0:00:01.98,Word,,0,0,0,,{\pos(540,1330)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}COFFEE
+Dialogue: 0,0:00:01.98,0:00:02.44,Word,,0,0,0,,{\pos(540,1330)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}EVERY
+Dialogue: 0,0:00:02.44,0:00:03.11,Word,,0,0,0,,{\pos(540,1330)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}WORKDAY
+Dialogue: 0,0:00:03.48,0:00:03.62,Word,,0,0,0,,{\pos(540,1330)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}FEELS
+Dialogue: 0,0:00:03.62,0:00:04.04,Word,,0,0,0,,{\pos(540,1330)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}SMALL
+Dialogue: 0,0:00:04.04,0:00:04.39,Word,,0,0,0,,{\pos(540,1330)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}RIGHT
+Dialogue: 0,0:00:04.82,0:00:04.96,Word,,0,0,0,,{\pos(540,1330)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}THAT'S
+Dialogue: 0,0:00:04.96,0:00:05.34,Word,,0,0,0,,{\pos(540,1330)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}TWENTY-FIVE
+Dialogue: 0,0:00:05.34,0:00:05.60,Word,,0,0,0,,{\pos(540,1330)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}DOLLARS
+Dialogue: 0,0:00:05.60,0:00:06.20,Word,,0,0,0,,{\pos(540,1330)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}A
+Dialogue: 0,0:00:06.20,0:00:06.88,Word,,0,0,0,,{\pos(540,1330)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}WEEK
+Dialogue: 0,0:00:06.88,0:00:07.18,Word,,0,0,0,,{\pos(540,1330)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}ABOUT
+Dialogue: 0,0:00:07.18,0:00:07.42,Word,,0,0,0,,{\pos(540,1330)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}THIRTEEN
+Dialogue: 0,0:00:07.42,0:00:07.63,Word,,0,0,0,,{\pos(540,1330)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}HUNDRED
+Dialogue: 0,0:00:07.63,0:00:07.84,Word,,0,0,0,,{\pos(540,1330)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}DOLLARS
+Dialogue: 0,0:00:07.84,0:00:08.60,Word,,0,0,0,,{\pos(540,1330)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}A
+Dialogue: 0,0:00:08.60,0:00:09.03,Word,,0,0,0,,{\pos(540,1330)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}YEAR
+Dialogue: 0,0:00:09.34,0:00:09.48,Word,,0,0,0,,{\pos(540,1330)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}PUT
+Dialogue: 0,0:00:09.48,0:00:09.68,Word,,0,0,0,,{\pos(540,1330)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}THAT
+Dialogue: 0,0:00:09.68,0:00:09.92,Word,,0,0,0,,{\pos(540,1330)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}MONEY
+Dialogue: 0,0:00:09.92,0:00:10.14,Word,,0,0,0,,{\pos(540,1330)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}IN
+Dialogue: 0,0:00:10.14,0:00:10.26,Word,,0,0,0,,{\pos(540,1330)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}AN
+Dialogue: 0,0:00:10.26,0:00:10.64,Word,,0,0,0,,{\pos(540,1330)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}INDEX
+Dialogue: 0,0:00:10.64,0:00:10.96,Word,,0,0,0,,{\pos(540,1330)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}FUND
+Dialogue: 0,0:00:10.96,0:00:12.14,Word,,0,0,0,,{\pos(540,1330)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}INSTEAD
+Dialogue: 0,0:00:12.14,0:00:12.26,Word,,0,0,0,,{\pos(540,1330)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}AT
+Dialogue: 0,0:00:12.26,0:00:12.59,Word,,0,0,0,,{\pos(540,1330)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}SEVEN
+Dialogue: 0,0:00:12.59,0:00:13.06,Word,,0,0,0,,{\pos(540,1330)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}PERCENT
+Dialogue: 0,0:00:13.06,0:00:13.36,Word,,0,0,0,,{\pos(540,1330)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}IN
+Dialogue: 0,0:00:13.36,0:00:13.66,Word,,0,0,0,,{\pos(540,1330)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}TEN
+Dialogue: 0,0:00:13.66,0:00:14.34,Word,,0,0,0,,{\pos(540,1330)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}YEARS
+Dialogue: 0,0:00:14.34,0:00:14.58,Word,,0,0,0,,{\pos(540,1330)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}IT
+Dialogue: 0,0:00:14.58,0:00:14.72,Word,,0,0,0,,{\pos(540,1330)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}COULD
+Dialogue: 0,0:00:14.72,0:00:15.00,Word,,0,0,0,,{\pos(540,1330)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}GROW
+Dialogue: 0,0:00:15.00,0:00:15.26,Word,,0,0,0,,{\pos(540,1330)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}TO
+Dialogue: 0,0:00:15.26,0:00:15.50,Word,,0,0,0,,{\pos(540,1330)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}ABOUT
+Dialogue: 0,0:00:15.50,0:00:16.20,Word,,0,0,0,,{\pos(540,1330)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}EIGHTEEN
+Dialogue: 0,0:00:16.20,0:00:16.91,Word,,0,0,0,,{\pos(540,1330)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}THOUSAND
+Dialogue: 0,0:00:16.91,0:00:17.37,Word,,0,0,0,,{\pos(540,1330)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}DOLLARS
+Dialogue: 0,0:00:17.67,0:00:17.80,Word,,0,0,0,,{\pos(540,1330)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}YOU
+Dialogue: 0,0:00:17.80,0:00:17.96,Word,,0,0,0,,{\pos(540,1330)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}DON'T
+Dialogue: 0,0:00:17.96,0:00:18.12,Word,,0,0,0,,{\pos(540,1330)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}HAVE
+Dialogue: 0,0:00:18.12,0:00:18.26,Word,,0,0,0,,{\pos(540,1330)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}TO
+Dialogue: 0,0:00:18.26,0:00:18.46,Word,,0,0,0,,{\pos(540,1330)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}QUIT
+Dialogue: 0,0:00:18.46,0:00:19.40,Word,,0,0,0,,{\pos(540,1330)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}COFFEE
+Dialogue: 0,0:00:19.40,0:00:19.60,Word,,0,0,0,,{\pos(540,1330)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}JUST
+Dialogue: 0,0:00:19.60,0:00:19.86,Word,,0,0,0,,{\pos(540,1330)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}KNOW
+Dialogue: 0,0:00:19.86,0:00:20.04,Word,,0,0,0,,{\pos(540,1330)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}WHAT
+Dialogue: 0,0:00:20.04,0:00:20.16,Word,,0,0,0,,{\pos(540,1330)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}IT
+Dialogue: 0,0:00:20.16,0:00:20.40,Word,,0,0,0,,{\pos(540,1330)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}REALLY
+Dialogue: 0,0:00:20.40,0:00:20.97,Word,,0,0,0,,{\pos(540,1330)\fscx88\fscy88\t(0,90,\fscx100\fscy100)}COSTS
+Dialogue: 0,0:00:10.96,0:00:17.67,Note,,0,0,0,,7% is a long-run stock market average, not guaranteed
+Dialogue: 0,0:00:17.67,0:00:24.20,Note,,0,0,0,,A simple money lesson, not financial advice
