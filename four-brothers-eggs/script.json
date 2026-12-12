@@ -1,0 +1,52 @@
+{
+ "title": "Four Brothers, Same $100 (The Egg Story)",
+ "voice": "elevenlabs:nPczCjzI2devNBz1zQrb",
+ "speed": 1.12,
+ "lead": 0.35,
+ "outro": 3.2,
+ "gap": 0.22,
+ "music": "audio/music.wav",
+ "sources": [
+  "A simplified teaching story (the 'egg selling' parable), retold with our own numbers: 1 hen lays 1 egg a day, an egg sells for $1, a hen costs $100 to buy or $20 a year to rent; the shop pre-pays 80 cents an egg; the bank lends $5,000 at 10% for a year.",
+  "Results checked in code: $365; $1,825; pre-sale $1,460 rents 73 more hens, 78 hens end with $26,645; plus 250 loan hens (328 total), minus $5,500 repaid, ends with $112,395. Feed and other costs ignored.",
+  "Not financial advice. Borrowing and selling in advance multiply losses as well as gains."
+ ],
+ "lines": [
+  {
+   "text": "Four brothers each get the same one hundred dollars. A year later, one has three hundred sixty-five dollars. Another has over one hundred thousand. Here's how."
+  },
+  {
+   "text": "The rules are simple. One hen lays one egg a day. Each egg sells for one dollar."
+  },
+  {
+   "text": "A hen costs one hundred dollars to buy, or twenty dollars a year to rent."
+  },
+  {
+   "text": "Brother one buys one hen. One egg a day, for a whole year. He ends up with three hundred sixty-five dollars."
+  },
+  {
+   "text": "Brother two thinks: why buy one hen, when I can rent five? Five eggs a day. He ends up with one thousand eight hundred twenty-five dollars."
+  },
+  {
+   "text": "Brother three rents five hens too. Then he tells the shop: pay me today for next year's eggs, and you get them for eighty cents each."
+  },
+  {
+   "text": "The shop pays him one thousand four hundred sixty dollars today. He rents seventy-three more hens with it."
+  },
+  {
+   "text": "Now he has seventy-eight hens. He ends up with about twenty-six thousand six hundred dollars."
+  },
+  {
+   "text": "Brother four does all of that, and also borrows five thousand dollars from a bank. That rents two hundred fifty more hens."
+  },
+  {
+   "text": "He pays the bank back with interest, and still ends up with about one hundred twelve thousand dollars."
+  },
+  {
+   "text": "But if the hens get sick, brothers three and four still owe the shop and the bank. Bigger plans, bigger risks."
+  },
+  {
+   "text": "Same one hundred dollars. Four different ideas. Which brother are you? One, two, three or four?"
+  }
+ ]
+}

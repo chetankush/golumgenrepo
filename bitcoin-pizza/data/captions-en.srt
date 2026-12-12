@@ -1,0 +1,71 @@
+1
+00:00:00,350 --> 00:00:02,810
+Would you pay ten thousand bitcoin for two pizzas?
+
+2
+00:00:03,055 --> 00:00:04,343
+Imagine you're Leo.
+
+3
+00:00:04,483 --> 00:00:07,292
+It's 2010, and bitcoin is almost worthless.
+
+4
+00:00:07,432 --> 00:00:09,765
+You mined ten thousand of them on your own computer.
+
+5
+00:00:09,905 --> 00:00:11,529
+They're worth about forty dollars.
+
+6
+00:00:11,670 --> 00:00:12,656
+You get hungry.
+
+7
+00:00:12,749 --> 00:00:14,095
+So you post online:
+
+8
+00:00:14,235 --> 00:00:16,440
+ten thousand bitcoin, for two pizzas.
+
+9
+00:00:16,685 --> 00:00:18,785
+Days later, a teenager says yes.
+
+10
+00:00:18,879 --> 00:00:20,805
+Two pizzas show up at your door.
+
+11
+00:00:20,899 --> 00:00:21,630
+You eat.
+
+12
+00:00:21,700 --> 00:00:22,721
+You smile.
+
+13
+00:00:22,815 --> 00:00:24,207
+Your bitcoin is gone.
+
+14
+00:00:24,452 --> 00:00:27,644
+Today, those coins are worth hundreds of millions of dollars.
+
+15
+00:00:27,830 --> 00:00:30,191
+This really happened in 2010,
+
+16
+00:00:30,211 --> 00:00:31,905
+to a programmer named Laszlo.
+
+17
+00:00:32,208 --> 00:00:33,825
+Now it's called Bitcoin Pizza Day.
+
+18
+00:00:33,845 --> 00:00:35,376
+Would you have bought the pizza?

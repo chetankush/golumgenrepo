@@ -9,6 +9,13 @@ video services, no API keys.
 
 `example-anthropic-ipo/` is a complete video project (a ~47 s money explainer) you can copy as a template.
 
+> **Coin Lessons videos are now made in the Shelbies style: see [`shelbies/README.md`](shelbies/README.md).**
+> A 1920s city gang (the Boss, the Older Brother, the Young One) as flat cartoon characters in real-lit Blender worlds,
+> telling true money tricks from history. Everything below (the three.js engine) and `egg-village/`, `coffee-blender/`
+> are kept as they are.
+>
+> **Which style:** a video for Coin Lessons → Shelbies. Any other video → the normal stick figures (this engine, below).
+
 ## What you need
 
 - Node.js 22+ and Google Chrome (the renderer drives Chrome headless, no npm packages)
@@ -81,3 +88,7 @@ Hand props: bag, ticket, clip, cash, bar, phone, book, cup, letter, box, glasses
 - Inter font (in `fonts/`): SIL Open Font License 1.1, see `fonts/LICENSE-Inter.txt`.
 - `src/brand/coin.png` is the Coin Lessons channel logo, shown in the corner and on the end card.
   Replace it with your own logo for your videos.
+
+## Blender route
+
+`coffee-blender/` builds a realistic 3D world in Blender (flat Leo cut-outs, one camera move, real lights and haze) from one Python script. See `coffee-blender/README.md`. Leo poses export with `node tools/capture.mjs sprites <dir> <json>`.

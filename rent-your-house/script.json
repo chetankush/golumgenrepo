@@ -1,0 +1,52 @@
+{
+ "title": "He Rents His House To Himself (Augusta Rule)",
+ "voice": "elevenlabs:TBD",
+ "speed": 1.07,
+ "lead": 0.35,
+ "outro": 3.2,
+ "gap": 0.22,
+ "music": "audio/music.wav",
+ "sources": [
+  "Augusta Rule: US tax code section 280A(g): rent a home out for 14 days or fewer a year and the rent is excluded from income.",
+  "Company side: rent paid at fair market value for a real business use (such as meetings) can be a business expense; keep records, minutes and comparable rates.",
+  "Example numbers ($9,000 a day x 14 days = $126,000) are illustrative. Not financial or tax advice."
+ ],
+ "lines": [
+  {
+   "text": "What if you rented your house to yourself, and paid zero tax?",
+   "gap": 0.25
+  },
+  {
+   "text": "Meet Leo. He owns a bakery, and a big house.",
+   "gap": 0.25
+  },
+  {
+   "text": "His bakery makes money, so the tax office wants a big piece.",
+   "gap": 0.25
+  },
+  {
+   "text": "So Leo's bakery rents his house for meetings. Nine thousand dollars a day.",
+   "gap": 0.25
+  },
+  {
+   "text": "The bakery pays less tax. And Leo? Rent your home for fourteen days or less, and that money is tax-free.",
+   "gap": 0.25
+  },
+  {
+   "text": "Fourteen days. One hundred twenty-six thousand dollars. Zero tax.",
+   "gap": 0.25
+  },
+  {
+   "text": "Then Nastya from the tax office knocks. Leo just shows her his calendar and notes.",
+   "gap": 0.25
+  },
+  {
+   "text": "It's called the Augusta Rule. It's legal, if the meetings are real, the price is fair, and you keep records.",
+   "gap": 0.25
+  },
+  {
+   "text": "Next year, the calendar starts over. Would you try it?",
+   "gap": 0.25
+  }
+ ]
+}

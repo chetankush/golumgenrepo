@@ -6,3 +6,21 @@ review/
 *.mp3
 .DS_Store
 __pycache__/
+assets/polyhaven/
+
+# rendered frames and Blender scenes (rebuildable, large)
+frames/
+frames_v*/
+*.blend
+*.blend1
+
+# Shelbies: Mr Quad's kit, his PDFs and outside skills stay local (rebuild: python3 shelbies/setup_kit.py <kit zip>)
+shelbies/kit/**
+!shelbies/kit/**/
+!shelbies/kit/rick-match/stories/00-rig-test/*.py
+!shelbies/kit/rick-match/stories/00-rig-test/script.json
+!shelbies/kit/rick-match/stories/00-rig-test/data/*.json
+shelbies/kit/.venv/
+shelbies/kit/rick-match/assets/
+shelbies/skills/
+shelbies/docs/*.pdf

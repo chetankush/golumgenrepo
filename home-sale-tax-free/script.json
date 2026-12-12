@@ -1,0 +1,52 @@
+{
+ "title": "Sell Your House Tax-Free (Home Sale Exclusion)",
+ "voice": "elevenlabs:TBD",
+ "speed": 1.12,
+ "lead": 0.35,
+ "outro": 3.2,
+ "gap": 0.22,
+ "music": "audio/music.wav",
+ "sources": [
+  "IRS Topic no. 701, Sale of your home (irs.gov/taxtopics/tc701) and IRS Publication 523: exclude up to $250,000 of gain ($500,000 on a joint return) on the sale of your main home.",
+  "Ownership and use tests: owned and used as your main home for at least 2 of the 5 years before the sale (the 2 years need not be consecutive). Generally not allowed if you excluded gain on another home sale in the 2 years before.",
+  "Example numbers ($300,000 bought, $520,000 sold, $220,000 profit) are illustrative. Not financial or tax advice; partial exclusions and other rules exist. US federal rule (IRC section 121)."
+ ],
+ "lines": [
+  {
+   "text": "What if you sold your house for a two hundred twenty thousand dollar profit, and paid zero tax?",
+   "gap": 0.25
+  },
+  {
+   "text": "Imagine you're Leo. You bought a house for three hundred thousand dollars.",
+   "gap": 0.25
+  },
+  {
+   "text": "Years later, you sell it for five hundred twenty thousand.",
+   "gap": 0.25
+  },
+  {
+   "text": "Nastya from the tax office wants her cut of that profit.",
+   "gap": 0.25
+  },
+  {
+   "text": "But there's a rule. Sell your main home, and the first two hundred fifty thousand dollars of profit is tax-free.",
+   "gap": 0.25
+  },
+  {
+   "text": "Married and filing together? It's five hundred thousand.",
+   "gap": 0.25
+  },
+  {
+   "text": "You just need two things. Own it for two years, and live in it for two of the last five.",
+   "gap": 0.25
+  },
+  {
+   "text": "So Leo pays zero tax, and Nastya leaves empty-handed.",
+   "gap": 0.25
+  },
+  {
+   "text": "You can use it once every two years. Would you sell?",
+   "gap": 0.25
+  }
+ ]
+}

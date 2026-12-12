@@ -1,0 +1,60 @@
+{
+ "duration": 38.426,
+ "voice": "nPczCjzI2devNBz1zQrb",
+ "lines": [
+  {
+   "i": 0,
+   "text": "Would you pay ten thousand bitcoin for two pizzas?",
+   "start": 0.35,
+   "end": 2.66
+  },
+  {
+   "i": 1,
+   "text": "Imagine you're Leo. It's 2010, and bitcoin is almost worthless.",
+   "start": 3.055,
+   "end": 7.142
+  },
+  {
+   "i": 2,
+   "text": "You mined ten thousand of them on your own computer. They're worth about forty dollars.",
+   "start": 7.432,
+   "end": 11.379
+  },
+  {
+   "i": 3,
+   "text": "You get hungry. So you post online: ten thousand bitcoin, for two pizzas.",
+   "start": 11.67,
+   "end": 16.29
+  },
+  {
+   "i": 4,
+   "text": "Days later, a teenager says yes. Two pizzas show up at your door.",
+   "start": 16.685,
+   "end": 20.655
+  },
+  {
+   "i": 5,
+   "text": "You eat. You smile. Your bitcoin is gone.",
+   "start": 20.899,
+   "end": 24.057
+  },
+  {
+   "i": 6,
+   "text": "Today, those coins are worth hundreds of millions of dollars.",
+   "start": 24.452,
+   "end": 27.494
+  },
+  {
+   "i": 7,
+   "text": "This really happened in 2010, to a programmer named Laszlo.",
+   "start": 27.83,
+   "end": 31.755
+  },
+  {
+   "i": 8,
+   "text": "Now it's called Bitcoin Pizza Day. Would you have bought the pizza?",
+   "start": 32.208,
+   "end": 35.226
+  }
+ ]
+}

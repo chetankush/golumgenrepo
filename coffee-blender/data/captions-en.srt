@@ -1,0 +1,35 @@
+1
+00:00:00,450 --> 00:00:03,107
+You buy a five dollar coffee every workday.
+
+2
+00:00:03,480 --> 00:00:04,390
+Feels small, right?
+
+3
+00:00:04,820 --> 00:00:06,590
+That's twenty-five dollars a week.
+
+4
+00:00:06,880 --> 00:00:09,030
+About thirteen hundred dollars a year.
+
+5
+00:00:09,340 --> 00:00:11,570
+Put that money in an index fund instead.
+
+6
+00:00:12,140 --> 00:00:14,150
+At seven percent, in ten years,
+
+7
+00:00:14,340 --> 00:00:17,372
+it could grow to about eighteen thousand dollars.
+
+8
+00:00:17,672 --> 00:00:19,050
+You don't have to quit coffee.
+
+9
+00:00:19,400 --> 00:00:20,970
+Just know what it really costs.

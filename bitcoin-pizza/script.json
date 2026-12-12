@@ -1,0 +1,52 @@
+{
+ "title": "He Paid 10,000 Bitcoin For Two Pizzas (Bitcoin Pizza Day)",
+ "voice": "elevenlabs:TBD",
+ "speed": 1.12,
+ "lead": 0.35,
+ "outro": 3.2,
+ "gap": 0.22,
+ "music": "audio/music.wav",
+ "sources": [
+  "Bitcoin Pizza Day: on May 22, 2010 programmer Laszlo Hanyecz paid 10,000 BTC for two Papa John's pizzas (Fortune, CoinDesk, TechCrunch, Bitcoin Magazine).",
+  "Value then: about $40 (sources say $25 to $41). Value today changes daily; 10,000 BTC is hundreds of millions of dollars at Dec 2026 prices (about $42K to $61K per BTC that month).",
+  "Not financial advice. Educational story only."
+ ],
+ "lines": [
+  {
+   "text": "Would you pay ten thousand bitcoin for two pizzas?",
+   "gap": 0.25
+  },
+  {
+   "text": "Imagine you're Leo. It's 2010, and bitcoin is almost worthless.",
+   "gap": 0.25
+  },
+  {
+   "text": "You mined ten thousand of them on your own computer. They're worth about forty dollars.",
+   "gap": 0.25
+  },
+  {
+   "text": "You get hungry. So you post online: ten thousand bitcoin, for two pizzas.",
+   "gap": 0.25
+  },
+  {
+   "text": "Days later, a teenager says yes. Two pizzas show up at your door.",
+   "gap": 0.25
+  },
+  {
+   "text": "You eat. You smile. Your bitcoin is gone.",
+   "gap": 0.25
+  },
+  {
+   "text": "Today, those coins are worth hundreds of millions of dollars.",
+   "gap": 0.25
+  },
+  {
+   "text": "This really happened in 2010, to a programmer named Laszlo.",
+   "gap": 0.25
+  },
+  {
+   "text": "Now it's called Bitcoin Pizza Day. Would you have bought the pizza?",
+   "gap": 0.25
+  }
+ ]
+}

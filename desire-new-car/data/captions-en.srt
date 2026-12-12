@@ -1,0 +1,131 @@
+1
+00:00:00,350 --> 00:00:01,661
+Your phone works fine.
+
+2
+00:00:01,801 --> 00:00:03,186
+So why do you want a new one?
+
+3
+00:00:03,206 --> 00:00:05,125
+Because a car company figured out this trick
+
+4
+00:00:05,145 --> 00:00:06,224
+a hundred years ago.
+
+5
+00:00:06,608 --> 00:00:09,347
+In the 1920s, Henry Ford sold the Model T.
+
+6
+00:00:09,417 --> 00:00:12,168
+Cheap, strong, and it lasted for years.
+
+7
+00:00:12,413 --> 00:00:14,343
+At one point, about half the cars sold
+
+8
+00:00:14,363 --> 00:00:16,092
+in America were Model Ts.
+
+9
+00:00:16,337 --> 00:00:18,460
+Everyone who wanted a car already had one.
+
+10
+00:00:18,647 --> 00:00:20,213
+So General Motors had a problem.
+
+11
+00:00:20,354 --> 00:00:21,576
+How do you sell a new car to
+
+12
+00:00:21,596 --> 00:00:23,511
+someone whose old car still works?
+
+13
+00:00:23,697 --> 00:00:25,245
+Their boss, Alfred Sloan,
+
+14
+00:00:25,265 --> 00:00:26,704
+came up with three ideas.
+
+15
+00:00:27,181 --> 00:00:29,351
+One: change the look every year.
+
+16
+00:00:29,445 --> 00:00:30,690
+Your car still runs,
+
+17
+00:00:30,710 --> 00:00:33,182
+but now everyone can see it's last year's model.
+
+18
+00:00:33,369 --> 00:00:35,226
+Two: a ladder of brands.
+
+19
+00:00:35,366 --> 00:00:36,665
+Start with a Chevrolet,
+
+20
+00:00:36,701 --> 00:00:37,888
+then climb up to a Buick,
+
+21
+00:00:37,908 --> 00:00:39,301
+and one day, a Cadillac.
+
+22
+00:00:39,545 --> 00:00:41,240
+Three: buy it on credit.
+
+23
+00:00:41,334 --> 00:00:42,034
+No cash?
+
+24
+00:00:42,054 --> 00:00:43,171
+Just pay a little every month.
+
+25
+00:00:43,191 --> 00:00:43,817
+It worked.
+
+26
+00:00:44,201 --> 00:00:46,882
+In 1927, Ford stopped making the Model T,
+
+27
+00:00:46,918 --> 00:00:48,845
+and Chevrolet sold more cars than Ford.
+
+28
+00:00:49,089 --> 00:00:50,470
+Today, it's the same trick.
+
+29
+00:00:50,610 --> 00:00:51,910
+A new phone every year,
+
+30
+00:00:51,945 --> 00:00:53,988
+a new color, and a monthly plan.
+
+31
+00:00:54,174 --> 00:00:55,083
+So before you upgrade,
+
+32
+00:00:55,103 --> 00:00:56,708
+ask one question: is it broken,
+
+33
+00:00:56,728 --> 00:00:58,178
+or does it just look old?

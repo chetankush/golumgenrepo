@@ -1,0 +1,50 @@
+{
+ "title": "Why You Want A New Phone (The 1920s Car Trick)",
+ "voice": "elevenlabs:nPczCjzI2devNBz1zQrb",
+ "speed": 1.12,
+ "lead": 0.35,
+ "outro": 3.2,
+ "gap": 0.22,
+ "music": "audio/music.wav",
+ "sources": [
+  "Model T: Ford's low-priced car; in the early 1920s it made up roughly half of US new-car sales.",
+  "Alfred P. Sloan became GM president in 1923 and pushed yearly model changes, a price ladder of brands ('a car for every purse and purpose': Chevrolet, Pontiac, Oldsmobile, Buick, Cadillac) and buying on instalments through GMAC (founded 1919).",
+  "Ford ended Model T production in May 1927 to retool for the Model A; Chevrolet outsold Ford that year.",
+  "Simplified history. Not financial advice."
+ ],
+ "lines": [
+  {
+   "text": "Your phone works fine. So why do you want a new one? Because a car company figured out this trick a hundred years ago."
+  },
+  {
+   "text": "In the 1920s, Henry Ford sold the Model T. Cheap, strong, and it lasted for years."
+  },
+  {
+   "text": "At one point, about half the cars sold in America were Model Ts. Everyone who wanted a car already had one."
+  },
+  {
+   "text": "So General Motors had a problem. How do you sell a new car to someone whose old car still works?"
+  },
+  {
+   "text": "Their boss, Alfred Sloan, came up with three ideas."
+  },
+  {
+   "text": "One: change the look every year. Your car still runs, but now everyone can see it's last year's model."
+  },
+  {
+   "text": "Two: a ladder of brands. Start with a Chevrolet, then climb up to a Buick, and one day, a Cadillac."
+  },
+  {
+   "text": "Three: buy it on credit. No cash? Just pay a little every month."
+  },
+  {
+   "text": "It worked. In 1927, Ford stopped making the Model T, and Chevrolet sold more cars than Ford."
+  },
+  {
+   "text": "Today, it's the same trick. A new phone every year, a new color, and a monthly plan."
+  },
+  {
+   "text": "So before you upgrade, ask one question: is it broken, or does it just look old?"
+  }
+ ]
+}

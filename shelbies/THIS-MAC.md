@@ -1,0 +1,17 @@
+# Running the rick-style-short skill on this Mac (Shelbies notes)
+
+The user's computer is a **MacBook Air M5, 16 GB, no NVIDIA card, no fan**. Setup is done; skip FIRST RUN.
+
+- **Kit root:** `~/Desktop/personal/golumgenrepo/shelbies/kit` (`set_root.py` already run; Windows `\` paths fixed; `"OPTIX"` changed to `"METAL"`). New stories go in `shelbies/kit/rick-match/stories/NN-<slug>/`.
+- **Blender:** `B=/Applications/Blender.app/Contents/MacOS/Blender`, run `"$B" -b -y --factory-startup -P script.py -- args`.
+- **Python tools:** `shelbies/kit/.venv/bin/python -I <tool>.py` (numpy, Pillow, scipy, opencv, faster-whisper). Ignore the harmless `objc ... AVFFrameReceiver` warning.
+- **Engine: EEVEE by default, not Cycles.** The kit's Cycles settings (`sets.render_settings`) are for an NVIDIA card; on this Mac Cycles takes minutes per frame. Use EEVEE Next (raytracing on, volumetrics on, TAA 32-64 samples) for previews and finals. Keep Cycles (Metal) only for a single hero still if asked. The flicker-lock rule (fixed seed, no adaptive) applies to Cycles only.
+- **The Air has no fan and slows down when hot.** Measured on the coffee short: ~8-12 s per Full HD EEVEE frame at first, a whole 726-frame render took 2-4.5 h. So: previews at 40-50% size and 16-24 samples; render the final overnight; one render at a time; quote 4-5 h per minute of video at Full HD.
+- **16 GB RAM:** Poly Haven textures at **2K**, not 4K; HDRIs at 2K-4K; cache sets as `.blend` and reuse them.
+- **Keep awake:** `caffeinate -i "$B" ...` instead of `stay_awake_while_rendering.ps1`. Skip `render/watchdog.py` (Windows `tasklist`); check progress with `ls frames | wc -l` and the log.
+- **Fonts:** Windows font paths in the Salted Cows example scripts don't exist here; use `/System/Library/Fonts/Supplemental/` (Arial Black.ttf, Arial Bold.ttf, Chalkduster.ttf) or `golumgenrepo/egg-village/fonts/Inter-Black.otf`.
+- **Voice:** free local Kokoro (`faceless-shorts` skill, `voice.py` + `words.py`), no key. ElevenLabs only after asking (CLAUDE.md key rule: ask every time, name key, cost).
+- **Downloads** (Poly Haven, Quaternius, Freesound) still need the user's yes with file, source and size. Shared Poly Haven textures already here: `golumgenrepo/assets/polyhaven/` (red_brick_03, wood_floor_worn, dark_wooden_planks, concrete_pavement, asphalt_02).
+- **Channel:** Coin Lessons (money lessons, USA). Stories should be true money tricks or scams in history told as a person doing a strange act (like Salted Cows → "watered stock"). **This is the house style for EVERY Coin Lessons video ("Shelbies", home: `golumgenrepo/shelbies/`, read its README.md first).** Cast: the 1920s city gang `boss`, `brother`, `young` (in `chars/cast.py`; original characters, never a real actor's likeness or show name). Hashtags in titles; SRT, YouTube pack and thumbnail per video.
+- The research and system PDFs are in `golumgenrepo/shelbies/docs/`.
+- **Proven on this Mac (2026-12-12):** `shelbies/kit/rick-match/stories/00-rig-test/test_rig.py` = the kit's `Toon` rig walking, lip-syncing a Kokoro line and casting a shadow inside the coffee café (EEVEE). Copy it as the starting template. Speed: ~3.5 s/frame at 50% size, 16 samples. Kit quirk: `toonrig.DEF` has no `mo_teeth`, so key `mo_teeth` on frame 1 or `solve()` raises KeyError. The "he" outfit is Salted Cows' drover; Leo and Nastya still need their own parts drawn via `chars/cast.py` + `toonparts.py`.
